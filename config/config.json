@@ -1,0 +1,17 @@
+{
+  "t1": {
+    "activity_minutes": 30,
+    "break_minutes": 10
+  },
+  "t2": {
+    "activity_minutes": 20,
+    "break_minutes": 20
+  },
+  "link_active": false,
+  "sounds": {
+    "t1_activity": "signal/electronic-alarm-signal.wav",
+    "t1_break": "signal/electronic-alarm-signal.wav",
+    "t2_activity": "signal/electronic-alarm-signal.wav",
+    "t2_break": "signal/electronic-alarm-signal.wav"
+  }
+}
